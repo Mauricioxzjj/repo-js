@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<!DOCTYPE html>
+
+<h1>Bem-vindo, faça o cadastro logo abaixo!</h1>
+<p>Preencha com suas informações logo abaixo</p>
+<from action="" method="get">
+    <fieldset>
+        <legend>Dados de acesso</legend>
+        <div>
+            <label for="nome">Insira seu nome:</label><br>
+            <input type="nome" id="nome" placeholder="Preencha" required> <br>
+            <br>
+            <label for="sobrenome">Insira seu sobrenome:</label><br>
+            <input type="text" id="sobrenome" placeholder="Preencha" required>
+            <br>
+            <br>
+            <label for="idade">Informe sua data de nascimento:</label><br>
+            <input type=date id="date">
+
+        </div><br>
+        <div>
+            <label for="categoria">Categoria</label><br>
+
+            <select id="categoria" name="categoria" required>
+                <option value="" selected disabled>Selecione uma categoria</option>
+                <option value="alimentos">Alimentos</option>
+                <option value="Bebidas">Bebidas</option>
+                <option value="limpeza">Limpeza</option>
+                <option value="higiene">Higiene pessoal</option>
+                <option value="informatica">Informatica</option>
+                <option value="outros">Outros</option>
+
+            </select>
+
+        </div><br>
+        <div><button type="submit">Entrar</button></div>
+</from>
+</fieldset>
+</body>
+
+</html>
